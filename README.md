@@ -10,8 +10,8 @@
 vinicius.belchior · software engineer · bauru, sp
 ```
 
-> _"Seja como os pássaros que, ao pousarem um instante sobre ramos muito leves,_
-> _sentem-nos ceder, mas cantam! Eles sabem que possuem asas."_
+> *"Seja como os pássaros que, ao pousarem um instante sobre ramos muito leves,*
+> *sentem-nos ceder, mas cantam! Eles sabem que possuem asas."*
 > — Victor Hugo
 
 <br/>
@@ -70,9 +70,9 @@ Azure        ████████████░░░░░░░░  infra
 ## GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Vinicius154&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=666666&icon_color=ffffff&border_color=21262d&count_private=true&hide_border=false&rank_icon=github"/>
+  <img height="170" src="https://github-stats-alpha.vercel.app/api?username=Vinicius154&cc=0d1117&tc=ffffff&ic=ffffff&bc=21262d"/>
   &nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinicius154&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=666666&border_color=21262d&langs_count=6&hide_border=false"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinicius154&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=666666&border_color=21262d&langs_count=6&hide_border=false&cache_seconds=1800"/>
 </div>
 
 <br/>
@@ -89,11 +89,11 @@ Azure        ████████████░░░░░░░░  infra
 
 ## Projetos
 
-| Repo                                                                              | O que é                                        | Stack             |
-| --------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------- |
-| [Java-Course](https://github.com/Vinicius154/Java-Course)                         | Estudando Java — exercícios e projetos do zero | Java              |
-| [Python DSA](https://github.com/Vinicius154/Curso-de-Python-Data-Science-Academy) | Fundamentos de Python para dados               | Python            |
-| [portfolio](https://github.com/Vinicius154/portfolio)                             | Meu site pessoal full stack                    | Next.js · FastAPI |
+| Repo | O que é | Stack |
+|------|---------|-------|
+| [Java-Course](https://github.com/Vinicius154/Java-Course) | Estudando Java — exercícios e projetos do zero | Java |
+| [Python DSA](https://github.com/Vinicius154/Curso-de-Python-Data-Science-Academy) | Fundamentos de Python para dados | Python |
+| [portfolio](https://github.com/Vinicius154/portfolio) | Meu site pessoal full stack | Next.js · FastAPI |
 
 <br/>
 
@@ -103,7 +103,7 @@ Azure        ████████████░░░░░░░░  infra
 
 <div align="center">
 
-_aberto a boas conversas — projetos, ideias, código._
+*aberto a boas conversas — projetos, ideias, código.*
 
 </div>
 
